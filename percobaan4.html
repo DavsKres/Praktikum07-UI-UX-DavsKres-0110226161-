@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>form sembako</h2>
+    <input id="ayam" type="text" placeholder="masukkan ayam">
+    <p id="pesan">silahkan isi ayam</p>
+
+    <script>
+        const inputayam = document.querySelector("#ayam");
+        const pesan = document.querySelector("#pesan");
+
+        function tampilkanPesan() {
+            const ayam = inputayam.value.trim();
+            pesan.textContent = ayam
+                ? "Selamat anda adalah ayam, " + ayam + "!"
+                : "Silahkan isi ayam";
+        }
+
+        inputayam.addEventListener("input", tampilkanPesan);
+    </script>
+</body>
+</html>
